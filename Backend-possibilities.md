@@ -8,6 +8,8 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 ### Syndication based
 
-https://syndie.de/index.html
+* https://syndie.de/index.html
+
+* https://github.com/redhog/cliqueclique
 
 ## Server/Client
