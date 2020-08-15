@@ -1,5 +1,3 @@
-# Backend possibilities
-
 ## P2P
 
 ### Messenger based
