@@ -12,6 +12,11 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 * https://github.com/redhog/cliqueclique
 
+### File sharing based
+
+* IPFS
+* Tahoe-LAFS
+
 ## Server/Client
 
 
