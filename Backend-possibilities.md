@@ -17,6 +17,10 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 * IPFS
 * Tahoe-LAFS
 
+### Chat-room like implementations
+
+* [Cabal](https://github.com/cabal-club)
+
 ## Server/Client
 
 
