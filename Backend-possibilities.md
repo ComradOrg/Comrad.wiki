@@ -14,6 +14,8 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 ### File sharing based
 
+* [IPV8 (Python)](https://py-ipv8.readthedocs.io/en/latest/basics/overlay_tutorial/)
+
 * Kademlia ([Python implementation](https://github.com/bmuller/kademlia))
 
 * IPFS ([Python tutorial](https://medium.com/python-pandemonium/getting-started-with-python-and-ipfs-94d14fdffd10))
