@@ -1,3 +1,15 @@
+## Best idea so far
+
+Stack would be:
+
+* Kademlia DHT runs on handful of seed servers we run/pay for, with data temporarily backed up (expiry date)
+
+* Client comes packaged with python Kademlia pointing to those seed servers
+
+* Client Kademlia (which uses UDP, not TCP) will need to be patched to use a [UDP Proxy](https://gist.github.com/vxgmichel/b2cf8536363275e735c231caef35a5df) in order to communicate over I2P. Tor will not work (circuit based, can't accomodate UDP packets)
+
+
+
 ## P2P
 
 ### Messenger based
