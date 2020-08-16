@@ -18,6 +18,8 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 * Kademlia ([Python implementation](https://github.com/bmuller/kademlia))
 
+* even better: [Kad.py](https://github.com/lawriebrown/kad.py)
+
 * IPFS ([Python tutorial](https://medium.com/python-pandemonium/getting-started-with-python-and-ipfs-94d14fdffd10))
 
 * Tahoe-LAFS
