@@ -30,6 +30,9 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 * [LBRY SDK in Python](https://github.com/lbryio/lbry-sdk)
 
+### Direct p2p?
+
+* [pyp2p](https://github.com/StorjOld/pyp2p)
 
 ## Server/Client
 
