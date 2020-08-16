@@ -8,7 +8,13 @@ Stack would be:
 
 * Client Kademlia (which uses UDP, not TCP) will need to be patched to use a [UDP Proxy](https://gist.github.com/vxgmichel/b2cf8536363275e735c231caef35a5df) in order to communicate over I2P. Tor will not work (circuit based, can't accomodate UDP packets)
 
+* All values will be encrypted according to a specific private key:
+    * Private key in case of private journal?
+    * 1:1 shared key in case of DM, or even posts which travel through contact networks
+    * Group shared key in cases of groups/region
+    * Private key everyone with the client has can decrypt "world" messages
 
+* All keys encrypte as well?
 
 ## P2P
 
