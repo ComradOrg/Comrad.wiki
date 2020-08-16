@@ -14,6 +14,8 @@ Most advanced? Built in Java. Works on Android and as a headless server.
 
 ### File sharing based
 
+* Kademlia ([Python implementation](https://github.com/bmuller/kademlia))
+
 * IPFS
 * Tahoe-LAFS
 
