@@ -9,3 +9,8 @@ Please help edit! I may be wrong about some of these things:
 | [Matrix](https://matrix.org/)                 | Group chat       | Slack            | Partly (federated)           | No?                                         | **Yes? (100% E2EE)**                      | ?                                   | Yes (?)                               | Yes (invited channels only?)     |                                           |
 | [Briar Messenger](https://briarproject.org/)  | Messenger        | WhatsApp         | **Fully (P2P)**              | **Yes? (Tor)**                              | **Yes (100% E2EE)**                       | None (needs 24/7 listener)          | Partly (public keys traded IRL)       | Yes (need initial contact?)      |                                           |
 | [Cabal Chat](https://cabal.chat/)             | Chatrooms        | IRC              | **Fully (P2P)**              | No (P2P reveals IP) <sup>1</sup>            | Mostly (shared key, not E2EE)             | Distributed Hash Table              | No (?)                                | Not really (public chat is open) |                                           |
+
+
+Sources:
+
+<sup>1.</sup> [Cabal FAQ: What kind of security is involved with Cabal?](https://cabal.chat/faq.html#:~:text=What%20kind%20of%20security%20does,is%20involved%20in%20a%20cabal)
