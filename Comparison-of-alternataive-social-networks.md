@@ -28,3 +28,8 @@
 | [Signal](https://signal.org/)                 | ✔️               | ✔️                 | ❌             | ❌                    | ✔️                          | ❌                            | ❌          | ❌            | ❌                 | ❌                         |
 
 
+## Data science for no reason
+
+Transforming the above ✔️ and ❌ marks into 1s and 0s in a dataframe, we can decompose features into factors using PCA, and show the distance between apps along the most distinguishing of those factors. From [this notebook](https://github.com/Komrade/Komrade/blob/master/docs/comparisons.ipynb):
+
+![](https://github.com/Komrade/Komrade/raw/master/docs/fig.landscape-alt-soc-media.png)
