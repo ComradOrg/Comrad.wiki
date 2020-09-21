@@ -1,3 +1,4 @@
+Please help edit! I may be wrong about some of these things:
 
 | Other cool thing                              | What is it?      | Kind of like...  | Decentralized?               | Anonymous?                                  | Confidential?                             | Data persistence?                   | Identity verification?                | Need invitation/server?          | What data can user find?                  | 
 | --------------------------------------------- | ---------------- | ---------------- | ---------------------------- | ------------------------------------------- | ----------------------------------------- | ----------------------------------- | ------------------------------------- | -------------------------------- | ----------------------------------------- | 
