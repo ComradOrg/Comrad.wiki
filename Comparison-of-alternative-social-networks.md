@@ -21,11 +21,12 @@
 | *[Komrade](http://komrade.app)*               | ✔️               | ❌?                | ✔️             | ✔️                    | ✔️                          | ✔️                            | ✔️?         | ❌            |
 | [Secure Scuttlebutt](https://scuttlebutt.nz/) | ✔️               | ❌?                | ❌             | ✔️                    | ✔️                          | ✔️                            | ✔️          | ❌?           |
 | [Diaspora](https://diasporafoundation.org/)   | ❌?              | ❌?                | ❌?            | ✔️                    | ❌                          | ✔️                            | ✔️          | ✔️?           |
-| [Mastodon](https://joinmastodon.org/)         | ✔️?              | ❌?                | ✔️?            | ✔️                    | ❌                          | ✔️                            | ✔️          | ✔️?           |
+| [Mastodon](https://joinmastodon.org/)         | ✔️              | ❌?                | ✔️            | ✔️                    | ❌                          | ✔️                            | ✔️          | ✔️?           |
 | [Matrix](https://matrix.org/)                 | ✔️               | ✔️                 | ❌?            | ✔️                    | ✔️                          | ❌                            | ❌?         | ❌?           |
 | [Briar Messenger](https://briarproject.org/)  | ✔️               | ✔️                 | ❌?            | ✔️                    | ✔️                          | ❌                            | ❌?         | ❌?           |
 | [Cabal Chat](https://cabal.chat/)             | ?               | ✔️                 | ❌?            | ✔️                    | ❌                          | ❌                            | ❌          | ❌            |
 | [Signal](https://signal.org/)                 | ✔️               | ✔️                 | ❌             | ❌                    | ✔️                          | ❌                            | ❌          | ❌            |
+
 
 
 
