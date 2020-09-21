@@ -1,5 +1,4 @@
 Please help edit! I may be wrong about some of these things:
-
 ### Comparison of their designs
 
 | Other cool thing                              | What is it?       | Kind of like...  | Decentralized?               | Anonymous?                                  | Confidential?                             | Data persistence?                   | Identity verification?                | Need invitation/server?          | What data can user find?                  |
@@ -22,11 +21,12 @@ Sources:
 
 | Other cool thing                              | DM users |
 | --------------------------------------------- | -------- |
-| *[Komrade](http://komrade.app*                |
-| [Secure Scuttlebutt](https://scuttlebutt.nz/) |
-| [Diaspora](https://diasporafoundation.org/)   |
-| [Mastodon](https://joinmastodon.org/)         |
-| [Matrix](https://matrix.org/)                 |
-| [Briar Messenger](https://briarproject.org/)  |
-| [Cabal Chat](https://cabal.chat/)             |
-| [Signal](https://signal.org/)                 | 
+| *[Komrade](http://komrade.app)*               | ✔️        |
+| [Secure Scuttlebutt](https://scuttlebutt.nz/) | ✔️        |
+| [Diaspora](https://diasporafoundation.org/)   | ?        |
+| [Mastodon](https://joinmastodon.org/)         | ?        |
+| [Matrix](https://matrix.org/)                 | ✔️        |
+| [Briar Messenger](https://briarproject.org/)  | ✔️        |
+| [Cabal Chat](https://cabal.chat/)             | ?        |
+| [Signal](https://signal.org/)                 | ✔️        |
+
