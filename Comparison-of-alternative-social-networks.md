@@ -32,4 +32,4 @@
 
 Transforming the above ✔️ and ❌ marks into 1s and 0s in a dataframe, we can decompose features into factors using PCA, and show the distance between apps along the most distinguishing of those factors. From [this notebook](https://github.com/Comrad/Comrad/blob/master/docs/comparisons.ipynb):
 
-![](https://github.com/Comrad/Comrad/raw/master/docs/fig.landscape-alt-soc-media.png)
+![](https://github.com/ComradOrg/Comrad/raw/master/docs/fig.landscape-alt-soc-media.png)
